@@ -10,7 +10,7 @@ const S = [
 export const metadata = { title: "Platform — ClearNarrator" };
 export default function Platform() {
   return (<SiteShell><PageHero eyebrow="Platform" title="One workflow from script to published audio" body="ClearNarrator brings casting, direction, review and delivery into a single production platform." />
-    {S.map(([id, t, d], i) => (<section id={id} key={id} className={`py-20 ${i % 2 ? "bg-paper2" : ""}`}><div className="wrap grid gap-10 md:grid-cols-2"><div><div className="eyebrow">{String(i + 1).padStart(2, "0")}</div><h2 className="mt-6 text-[48px] font-medium leading-tight">{t}</h2><p className="mt-6 text-[20px] leading-8 text-mute">{d}</p></div>
+    {S.map(([id, t, d], i) => (<section id={id} key={id} className={`py-20 ${i % 2 ? "bg-paper2" : ""}`}><div className="wrap"><div className="max-w-3xl"><div className="eyebrow">{String(i + 1).padStart(2, "0")}</div><h2 className="mt-6 text-[48px] font-medium leading-tight">{t}</h2><p className="mt-6 text-[20px] leading-8 text-mute">{d}</p></div>
       <div className="shadow-hard border border-ink bg-paper p-6"><div className="font-mono text-xs">{t.toUpperCase()}</div>{[1, 2, 3].map((k) => <div key={k} className="mt-4 flex items-center gap-3 border-b border-ink/15 pb-4"><span className="h-5 w-5 bg-brand" /><span className="h-3 flex-1 bg-ink/10" /></div>)}</div></div></section>))}
     <CtaBand /></SiteShell>);
 }

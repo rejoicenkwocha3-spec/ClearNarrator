@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Search, Sparkles, CircleCheck, Send, RotateCw } from "lucide-react";
 import { SiteShell } from "@/components/SiteShell";
-import { HeroWorkflow, VoiceGrid, Proof, UseCases, Faq } from "@/components/home-client";
+import { VoiceGrid, UseCases, Faq } from "@/components/home-client";
 import { PLANS } from "@/lib/plans";
 
 const STEPS = [
@@ -22,7 +22,7 @@ export default function Home() {
             <p className="mt-8 max-w-xl text-[22px] leading-9 text-mute">Choose a voice, direct the final delivery with your own pronunciation and pacing, and produce voiceover content at scale — all in one workflow.</p>
             <div className="mt-10 flex flex-wrap gap-4"><Link href="/signup" className="btn-blue">Get started <ArrowRight size={18} /></Link><Link href="/login" className="btn-line">Sign in</Link></div>
           </div>
-          <HeroWorkflow />
+          <div className="relative hidden min-h-[360px] lg:block"><div className="absolute right-10 top-0 h-60 w-80 bg-pink" style={{ clipPath: "polygon(0 100%, 85% 0, 100% 100%)" }} /><div className="stripes absolute bottom-6 left-10 h-52 w-28" /><div className="absolute bottom-0 right-0 h-40 w-72 bg-lime" style={{ clipPath: "polygon(0 0, 100% 0, 70% 100%)" }} /></div>
         </div>
       </section>
 
@@ -54,13 +54,6 @@ export default function Home() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="bg-paper pb-24">
-        <div className="wrap">
-          <div className="grid gap-6 md:grid-cols-2"><h2 className="text-[48px] font-medium leading-[1.05] md:text-[64px]">Half of the Fortune 100 uses ClearNarrator for voiceover</h2><p className="text-[22px] leading-9 text-mute">Since launch, teams have produced more than 100M minutes of professional voiceover with ClearNarrator.</p></div>
-          <Proof />
         </div>
       </section>
 
